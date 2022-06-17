@@ -6,7 +6,7 @@
 * GET /api/users/:id returns a user/profile
 * POST /api/users : sign up
 * PATCH /api/users/:id update user/profile 
-* DELETE /api/users/:id:  delete user's profile
+* DELETE /api/users/:id  delete user's profile
 
 # Session
 
